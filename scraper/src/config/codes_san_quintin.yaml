@@ -1,0 +1,31 @@
+jurisdiction: municipal_sq
+codes:
+  - code_id: reglamento_admin_publica_sq
+    name: "Reglamento de la Administración Pública Municipal para el Ayuntamiento de San Quintín"
+    code_type: reglamento_municipal
+    source: san_quintin_muni
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: bando_policia_gobierno_sq
+    name: "Bando de Policía y Gobierno del Municipio de San Quintín"
+    code_type: bando
+    source: san_quintin_muni
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_interior_ayuntamiento_sq
+    name: "Reglamento Interior del Ayuntamiento de San Quintín"
+    code_type: reglamento_municipal
+    source: san_quintin_muni
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0

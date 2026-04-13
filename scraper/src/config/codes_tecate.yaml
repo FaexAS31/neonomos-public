@@ -1,0 +1,41 @@
+jurisdiction: municipal_tec
+codes:
+  - code_id: reglamento_admin_publica_tec
+    name: "Reglamento de la Administración Pública Municipal de Tecate"
+    code_type: reglamento_municipal
+    source: tecate_muni
+    base_url: "https://tecate.gob.mx/"
+    toc_url: "https://tecate.gob.mx/normatividad"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_interior_ayuntamiento_tec
+    name: "Reglamento Interior del Ayuntamiento de Tecate"
+    code_type: reglamento_municipal
+    source: tecate_muni
+    base_url: "https://tecate.gob.mx/"
+    toc_url: "https://tecate.gob.mx/normatividad"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_transparencia_tec
+    name: "Reglamento de Transparencia y Acceso a la Información Pública del Municipio de Tecate"
+    code_type: reglamento_municipal
+    source: tecate_muni
+    base_url: "https://tecate.gob.mx/"
+    toc_url: "https://tecate.gob.mx/normatividad"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_sare_tec
+    name: "Reglamento del Sistema de Apertura Rápida de Empresas del Municipio de Tecate"
+    code_type: reglamento_municipal
+    source: tecate_muni
+    base_url: "https://tecate.gob.mx/"
+    toc_url: "https://tecate.gob.mx/normatividad"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0

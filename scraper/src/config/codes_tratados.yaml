@@ -1,0 +1,124 @@
+jurisdiction: federal
+state_name: "Federal"
+codes:
+  # --- Key international treaties for BC practice ---
+
+  - code_id: convencion_americana_ddhh_federal
+    name: "Convención Americana sobre Derechos Humanos (Pacto de San José)"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.corteidh.or.cr/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.corteidh.or.cr/tablas/17229a.pdf"
+    expected_articles: 0
+
+  - code_id: pidcp_federal
+    name: "Pacto Internacional de Derechos Civiles y Políticos"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.ohchr.org/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.ohchr.org/sites/default/files/ccpr_SP.pdf"
+    expected_articles: 0
+
+  - code_id: pidesc_federal
+    name: "Pacto Internacional de Derechos Económicos, Sociales y Culturales"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.ohchr.org/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.ohchr.org/sites/default/files/cescr_SP.pdf"
+    expected_articles: 0
+
+  - code_id: convencion_viena_relaciones_consulares_federal
+    name: "Convención de Viena sobre Relaciones Consulares"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.oas.org/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://legal.un.org/avl/pdf/ha/vccr/vccr_s.pdf"
+    expected_articles: 0
+
+  - code_id: convencion_haya_sustraccion_menores_federal
+    name: "Convenio de La Haya sobre los Aspectos Civiles de la Sustracción Internacional de Menores"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.hcch.net/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://assets.hcch.net/docs/3f7adad6-1f2b-4ec6-8c17-2705c6a03c76.pdf"
+    expected_articles: 0
+
+  - code_id: convencion_haya_notificacion_federal
+    name: "Convenio de La Haya sobre la Notificación o Traslado en el Extranjero de Documentos Judiciales y Extrajudiciales"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.hcch.net/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://assets.hcch.net/docs/1ba6d2cb-6234-4eaf-a3ce-db716dd95e61.pdf"
+    expected_articles: 0
+
+  - code_id: tratado_extradicion_mexico_eeuu_federal
+    name: "Tratado de Extradición entre México y Estados Unidos de América"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.oas.org/ext/Portals/33/Files/TreatiesB/Mex_tratbil_eua_esp_1.pdf"
+    expected_articles: 0
+
+  - code_id: convencion_interamericana_obligaciones_alimentarias_federal
+    name: "Convención Interamericana sobre Obligaciones Alimentarias"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.oas.org/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "http://www.oas.org/dil/esp/Convencion_Interamericana_sobre_Obligaciones_Alimentarias_Argentina.pdf"
+    expected_articles: 0
+
+  - code_id: convencion_eliminacion_discriminacion_mujer_federal
+    name: "Convención sobre la Eliminación de Todas las Formas de Discriminación contra la Mujer (CEDAW)"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.ohchr.org/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.ohchr.org/sites/default/files/cedaw_SP.pdf"
+    expected_articles: 0
+
+  - code_id: convencion_derechos_nino_federal
+    name: "Convención sobre los Derechos del Niño"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.ohchr.org/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.ohchr.org/sites/default/files/crc_SP.pdf"
+    expected_articles: 0
+
+  - code_id: tmec_federal
+    name: "Tratado entre México, Estados Unidos y Canadá (T-MEC/USMCA)"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://dof.gob.mx/2020/SRE/T_MEC_290620.pdf"
+    expected_articles: 0
+
+  - code_id: convencion_interamericana_asistencia_mutua_penal_federal
+    name: "Convención Interamericana sobre Asistencia Mutua en Materia Penal"
+    code_type: tratado
+    source: diputados
+    base_url: "https://www.oas.org/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.oas.org/juridico/spanish/tratados/a-55.html"
+    expected_articles: 0

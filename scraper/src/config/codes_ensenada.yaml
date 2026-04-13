@@ -1,0 +1,51 @@
+jurisdiction: municipal_ens
+codes:
+  - code_id: reglamento_transito_ens
+    name: "Reglamento de Tránsito para el Municipio de Ensenada"
+    code_type: reglamento_municipal
+    source: ensenada_muni
+    base_url: "https://www.ensenada.gob.mx/"
+    toc_url: "https://www.ensenada.gob.mx/?page_id=11151"
+    article_url_template: ""
+    pdf_url: "https://www.ordenjuridico.gob.mx/Estatal/BAJA%20CALIFORNIA/Municipios/Ensenada/18REG.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_admin_publica_ens
+    name: "Reglamento de la Administración Pública para el Municipio de Ensenada"
+    code_type: reglamento_municipal
+    source: ensenada_muni
+    base_url: "https://www.ensenada.gob.mx/"
+    toc_url: "https://www.ensenada.gob.mx/?page_id=11151"
+    article_url_template: ""
+    pdf_url: "https://www.ensenada.gob.mx/wp-content/uploads/2024/09/REGLAMENTO-DE-LA-ADMINISTRACI%C3%93N-P%C3%9ABLICA-PARA-EL-MUNICIPIO-DE-ENSENADA.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_interior_ayuntamiento_ens
+    name: "Reglamento Interior para el Ayuntamiento de Ensenada"
+    code_type: reglamento_municipal
+    source: ensenada_muni
+    base_url: "https://www.ensenada.gob.mx/"
+    toc_url: "https://www.ensenada.gob.mx/?page_id=11151"
+    article_url_template: ""
+    pdf_url: "https://www.ensenada.gob.mx/wp-content/uploads/2022/10/REGLAMENTO-INTERIOR-PARA-EL-AYUNTAMIENTO-DE-ENSENADA-BAJA-CALIFORNIA-1.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_edificaciones_ens
+    name: "Reglamento de la Ley de Edificaciones para el Municipio de Ensenada"
+    code_type: reglamento_municipal
+    source: ensenada_muni
+    base_url: "https://www.ensenada.gob.mx/"
+    toc_url: "https://www.ensenada.gob.mx/?page_id=11151"
+    article_url_template: ""
+    pdf_url: "https://www.ensenada.gob.mx/wp-content/uploads/2021/11/Reglamento-de-la-Ley-de-Edificaciones-para-el-Municipio-de-Ensenada-Baja-California.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_policia_transito_ens
+    name: "Reglamento Interior de la Subdirección de Policía y Tránsito del Municipio de Ensenada"
+    code_type: reglamento_municipal
+    source: ensenada_muni
+    base_url: "https://www.ensenada.gob.mx/"
+    toc_url: "https://www.ensenada.gob.mx/?page_id=11151"
+    article_url_template: ""
+    pdf_url: "https://www.ensenada.gob.mx/wp-content/uploads/2021/11/Reglamento-Interior-de-la-subdireccion-de-policia-y-transito-del-Municipio-de-Ensenada-Baja-California.pdf"
+    expected_articles: 0

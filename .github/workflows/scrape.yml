@@ -1,0 +1,178 @@
+name: Weekly Scrape
+
+on:
+  schedule:
+    - cron: '0 6 * * 0'  # Every Sunday at 6am UTC
+  workflow_dispatch:       # Allow manual trigger
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install Tesseract OCR for scanned PDF extraction
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-spa
+
+      - name: Install scraper dependencies
+        working-directory: scraper
+        run: pip install -e ".[dev]"
+
+      - name: Setup SSH tunnel to database
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.HETZNER_SSH_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H ${{ secrets.HETZNER_HOST }} >> ~/.ssh/known_hosts 2>/dev/null
+          ssh -fN -L 5432:localhost:5432 neonomos@${{ secrets.HETZNER_HOST }}
+          # Verify tunnel is live before proceeding
+          sleep 3
+          for i in 1 2 3 4 5; do
+            if nc -zv localhost 5432 2>&1; then
+              echo "SSH tunnel verified on attempt $i"
+              break
+            fi
+            if [ $i -eq 5 ]; then
+              echo "CRITICAL: SSH tunnel failed after 5 attempts"
+              exit 1
+            fi
+            echo "Tunnel not ready, retrying in 3s (attempt $i/5)..."
+            sleep 3
+          done
+
+      - name: Run scraper (BC laws) with retry
+        working-directory: scraper
+        env:
+          DATABASE_URL: "postgresql://neonomos:${{ secrets.DB_PASSWORD }}@localhost:5432/juridicomotor"
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
+        run: |
+          attempt=0
+          max_attempts=3
+          while [ $attempt -lt $max_attempts ]; do
+            attempt=$((attempt + 1))
+            echo "=== BC scrape attempt $attempt/$max_attempts ==="
+            if python -m src.cli run --jurisdiction bc; then
+              echo "BC scrape succeeded on attempt $attempt"
+              break
+            fi
+            if [ $attempt -eq $max_attempts ]; then
+              echo "CRITICAL: BC scrape failed after $max_attempts attempts"
+              exit 1
+            fi
+            delay=$((30 * (2 ** (attempt - 1))))
+            echo "BC scrape failed, retrying in ${delay}s..."
+            sleep $delay
+          done
+
+      - name: Run scraper (federal laws) with retry
+        working-directory: scraper
+        env:
+          DATABASE_URL: "postgresql://neonomos:${{ secrets.DB_PASSWORD }}@localhost:5432/juridicomotor"
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
+        run: |
+          attempt=0
+          max_attempts=3
+          while [ $attempt -lt $max_attempts ]; do
+            attempt=$((attempt + 1))
+            echo "=== Federal scrape attempt $attempt/$max_attempts ==="
+            if python -m src.cli run --jurisdiction federal; then
+              echo "Federal scrape succeeded on attempt $attempt"
+              break
+            fi
+            if [ $attempt -eq $max_attempts ]; then
+              echo "CRITICAL: Federal scrape failed after $max_attempts attempts"
+              exit 1
+            fi
+            delay=$((30 * (2 ** (attempt - 1))))
+            echo "Federal scrape failed, retrying in ${delay}s..."
+            sleep $delay
+          done
+
+      - name: Post-scrape validation
+        env:
+          DATABASE_URL: "postgresql://neonomos:${{ secrets.DB_PASSWORD }}@localhost:5432/juridicomotor"
+        run: |
+          echo "=== Post-scrape validation ==="
+          # Check for failed scrape runs in the last 2 hours
+          FAILED_RUNS=$(psql "$DATABASE_URL" -t -A -c \
+            "SELECT COUNT(*) FROM scrape_runs WHERE status='failed' AND started_at > NOW() - INTERVAL '2 hours';")
+          echo "Failed runs in last 2h: $FAILED_RUNS"
+          if [ "$FAILED_RUNS" -gt "0" ]; then
+            echo "WARNING: $FAILED_RUNS scrape runs failed"
+            psql "$DATABASE_URL" -c \
+              "SELECT code_id, status, error_details::text FROM scrape_runs WHERE status='failed' AND started_at > NOW() - INTERVAL '2 hours';"
+          fi
+
+          # Check total article count is reasonable (should be >0 for each jurisdiction)
+          BC_ARTICLES=$(psql "$DATABASE_URL" -t -A -c \
+            "SELECT COUNT(*) FROM articles a JOIN legal_codes lc ON a.code_id = lc.id WHERE lc.jurisdiction = 'bc';")
+          FED_ARTICLES=$(psql "$DATABASE_URL" -t -A -c \
+            "SELECT COUNT(*) FROM articles a JOIN legal_codes lc ON a.code_id = lc.id WHERE lc.jurisdiction = 'federal';")
+          echo "BC articles: $BC_ARTICLES"
+          echo "Federal articles: $FED_ARTICLES"
+
+          if [ "$BC_ARTICLES" -eq "0" ]; then
+            echo "CRITICAL: Zero BC articles in database after scrape"
+            exit 1
+          fi
+          if [ "$FED_ARTICLES" -eq "0" ]; then
+            echo "CRITICAL: Zero federal articles in database after scrape"
+            exit 1
+          fi
+
+          # Check recently updated articles exist
+          RECENT_UPDATES=$(psql "$DATABASE_URL" -t -A -c \
+            "SELECT COUNT(*) FROM articles WHERE last_verified_at > NOW() - INTERVAL '2 hours';")
+          echo "Articles verified in last 2h: $RECENT_UPDATES"
+          if [ "$RECENT_UPDATES" -eq "0" ]; then
+            echo "WARNING: No articles were verified in the last 2 hours"
+          fi
+
+      - name: Generate reform notifications
+        if: success()
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+          SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
+        run: |
+          curl -sf -X POST "$APP_URL/api/scrape-health/notify" \
+            -H "Authorization: Bearer $SCRAPER_API_KEY" \
+            -H "Content-Type: application/json" \
+            --max-time 30 || echo "Notification generation failed (non-blocking)"
+
+      - name: Deliver email alerts
+        if: success()
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+          SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
+        run: |
+          curl -sf -X POST "$APP_URL/api/notifications/deliver" \
+            -H "Authorization: Bearer $SCRAPER_API_KEY" \
+            -H "Content-Type: application/json" \
+            --max-time 60 || echo "Email delivery failed (non-blocking)"
+
+      - name: Retry failed notifications (DLQ)
+        if: success()
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+          SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
+        run: |
+          curl -sf -X POST "$APP_URL/api/notifications/retry" \
+            -H "Authorization: Bearer $SCRAPER_API_KEY" \
+            -H "Content-Type: application/json" \
+            --max-time 30 || echo "Notification retry failed (non-blocking)"
+
+      - name: Cleanup stale embedding cache
+        if: always()
+        working-directory: scraper
+        env:
+          DATABASE_URL: "postgresql://neonomos:${{ secrets.DB_PASSWORD }}@localhost:5432/juridicomotor"
+        run: python -m src.cli cleanup-cache --ttl-hours 48 || echo "Cache cleanup failed (non-blocking)"

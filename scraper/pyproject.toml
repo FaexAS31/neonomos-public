@@ -1,0 +1,47 @@
+[project]
+name = "neonomos-scraper"
+version = "0.1.0"
+description = "Legal web scraping infrastructure for Neonomos"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "psycopg[binary]>=3.2",
+    "openai>=1.40",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "structlog>=24.1",
+    "tenacity>=8.3",
+    "click>=8.1",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "pymupdf>=1.24",
+]
+
+[project.optional-dependencies]
+playwright = ["playwright>=1.44"]
+monitoring = ["sentry-sdk>=2.0"]
+dev = ["pytest>=8.2", "pytest-asyncio>=0.23", "respx>=0.21", "ruff>=0.5"]
+
+[project.scripts]
+jm-scrape = "src.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = [
+    "integration: tests that require PostgreSQL (docker compose -f docker-compose.test.yml up -d)",
+]

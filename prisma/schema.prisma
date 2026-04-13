@@ -1,0 +1,728 @@
+generator client {
+  provider        = "prisma-client"
+  output          = "../src/generated/prisma"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  extensions = [vector, pgcrypto, uuidOssp(map: "uuid-ossp")]
+}
+
+model User {
+  id            String   @id @default(uuid())
+  email         String   @unique
+  passwordHash  String?  @map("password_hash")
+  emailVerified Boolean  @default(false) @map("email_verified")
+  createdAt     DateTime @default(now()) @map("created_at")
+  trialEndsAt   DateTime @map("trial_ends_at")
+
+  subscription       Subscription?
+  usageEvents        UsageEvent[]
+  feedbacks          Feedback[]
+  expedientes        Expediente[]
+  follows            UserFollow[]
+  notifications      Notification[]
+  preferences        UserPreference?
+  passwordResets     PasswordReset[]
+  emailVerifications EmailVerification[]
+
+  @@map("users")
+}
+
+model EmailVerification {
+  id         String    @id @default(uuid())
+  userId     String    @map("user_id")
+  token      String    @unique
+  expiresAt  DateTime  @map("expires_at")
+  verifiedAt DateTime? @map("verified_at")
+  createdAt  DateTime  @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([token])
+  @@index([expiresAt])
+  @@map("email_verifications")
+}
+
+model PasswordReset {
+  id        String   @id @default(uuid())
+  userId    String   @map("user_id")
+  token     String   @unique
+  expiresAt DateTime @map("expires_at")
+  usedAt    DateTime? @map("used_at")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([token])
+  @@index([expiresAt])
+  @@map("password_resets")
+}
+
+model Subscription {
+  id                   String             @id @default(uuid())
+  userId               String             @unique @map("user_id")
+  stripeCustomerId     String?            @map("stripe_customer_id")
+  stripeSubscriptionId String?            @map("stripe_subscription_id")
+  status               SubscriptionStatus @default(trialing)
+  currentPeriodEnd     DateTime?          @map("current_period_end")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("subscriptions")
+}
+
+enum SubscriptionStatus {
+  trialing
+  active
+  past_due
+  canceled
+  expired
+}
+
+model Article {
+  id            String                @id @default(uuid())
+  codeId        String                @map("code_id") @db.VarChar(50)
+  book          String
+  title         String
+  chapter       String
+  articleNum    String                @map("article_num")
+  content       String
+  embedding     Unsupported("vector(1536)")?
+  searchVector  Unsupported("tsvector")? @map("search_vector")
+  hierarchyPath  String                @map("hierarchy_path")
+  lastUpdated    DateTime?             @map("last_updated") @db.Date
+  contentHash    String?               @map("content_hash")
+  summary        String?
+  knowledgePath  Json?                 @map("knowledge_path")
+  sourceUrl          String?               @map("source_url")
+  sourcePageNum      Int?                  @map("source_page_num")
+  sourceDocumentId   String?               @map("source_document_id")
+  sourceFragment     String?               @map("source_fragment")
+  verificationStatus String?               @default("verified") @map("verification_status") @db.VarChar(20)
+  lastVerifiedAt     DateTime?             @default(now()) @map("last_verified_at")
+
+  legalCode          LegalCode           @relation(fields: [codeId], references: [id], onDelete: Restrict)
+  sourceDocument     SourceDocument?     @relation(fields: [sourceDocumentId], references: [id], onDelete: SetNull)
+  sourceRelations    ArticleRelation[]   @relation("SourceArticle")
+  targetRelations    ArticleRelation[]   @relation("TargetArticle")
+  feedbacks          Feedback[]
+  versions           ArticleVersion[]
+  decreeArticles     DecreeArticle[]
+  caseArticles       CaseArticle[]
+  notes              ArticleNote[]
+  sourceConnections  CaseConnection[]    @relation("SourceConnection")
+  targetConnections  CaseConnection[]    @relation("TargetConnection")
+  followers          UserFollow[]
+  jurisprudenceLinks ArticleJurisprudence[]
+  cidhLinks          ArticleCidh[]
+  conceptLinks       ConceptArticle[]
+  explanations       ArticleExplanation[]
+
+  @@unique([codeId, articleNum])
+  @@index([codeId, hierarchyPath])
+  @@map("articles")
+}
+
+model ArticleRelation {
+  id              String  @id @default(uuid())
+  sourceArticleId String  @map("source_article_id")
+  targetArticleId String  @map("target_article_id")
+  relationType    String  @map("relation_type")
+  context         String?
+  weight          Float   @default(1.0)
+  confidence      Float   @default(1.0)
+  discoveryMethod String  @default("regex") @map("discovery_method")
+  category        String?
+
+  sourceArticle Article @relation("SourceArticle", fields: [sourceArticleId], references: [id], onDelete: Cascade)
+  targetArticle Article @relation("TargetArticle", fields: [targetArticleId], references: [id], onDelete: Cascade)
+
+  @@unique([sourceArticleId, targetArticleId, relationType, discoveryMethod])
+  @@index([sourceArticleId])
+  @@index([targetArticleId])
+  @@index([discoveryMethod])
+  @@index([relationType])
+  @@map("article_relations")
+}
+
+model UsageEvent {
+  id        String   @id @default(uuid())
+  userId    String   @map("user_id")
+  eventType String   @map("event_type")
+  metadata  Json?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt(sort: Desc)])
+  @@map("usage_events")
+}
+
+model Feedback {
+  id          String   @id @default(uuid())
+  userId      String   @map("user_id")
+  articleId   String?  @map("article_id")
+  searchQuery String?  @map("search_query")
+  isUseful    Boolean  @map("is_useful")
+  comment     String?
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  article Article? @relation(fields: [articleId], references: [id], onDelete: SetNull)
+
+  @@map("feedbacks")
+}
+
+model LegalCode {
+  id            String      @id
+  name          String
+  jurisdiction  String
+  codeType      String      @map("code_type")
+  sourceUrl     String      @map("source_url")
+  articleCount  Int         @default(0) @map("article_count")
+  lastScrapedAt DateTime?   @map("last_scraped_at")
+  lastChangedAt DateTime?   @map("last_changed_at")
+  isActive      Boolean     @default(true) @map("is_active")
+  metadata        Json?
+  sourcePriority  Int         @default(1) @map("source_priority")
+  createdAt       DateTime    @default(now()) @map("created_at")
+  updatedAt       DateTime    @updatedAt @map("updated_at")
+
+  articles              Article[]
+  scrapeRuns            ScrapeRun[]
+  reformDecrees         ReformDecree[]
+  follows               UserFollow[]
+  sourceDocuments       SourceDocument[]
+  notificationFailures  NotificationFailure[]
+
+  @@index([jurisdiction])
+  @@map("legal_codes")
+}
+
+model ScrapeRun {
+  id                String    @id @default(uuid())
+  codeId            String    @map("code_id")
+  status            String    @default("running")
+  source            String
+  articlesFound     Int       @default(0) @map("articles_found")
+  articlesInserted  Int       @default(0) @map("articles_inserted")
+  articlesUpdated   Int       @default(0) @map("articles_updated")
+  articlesUnchanged Int       @default(0) @map("articles_unchanged")
+  errorsCount       Int       @default(0) @map("errors_count")
+  errorDetails      Json?     @map("error_details")
+  metadata          Json?
+  startedAt         DateTime  @default(now()) @map("started_at")
+  completedAt       DateTime? @map("completed_at")
+  durationSeconds   Float?    @map("duration_seconds")
+
+  legalCode         LegalCode @relation(fields: [codeId], references: [id])
+  articleVersions   ArticleVersion[]
+  sourceDocuments   SourceDocument[]
+
+  @@index([codeId, startedAt(sort: Desc)])
+  @@index([status])
+  @@map("scrape_runs")
+}
+
+model ArticleVersion {
+  id            String    @id @default(uuid())
+  articleId     String    @map("article_id")
+  scrapeRunId   String    @map("scrape_run_id")
+  content       String
+  contentHash   String    @map("content_hash")
+  book          String
+  title         String
+  chapter       String
+  changedFields Json?     @map("changed_fields")
+  versionNumber    Int       @default(1) @map("version_number")
+  detectedAt       DateTime  @default(now()) @map("detected_at")
+  effectiveDate    DateTime? @map("effective_date") @db.Date
+  decreeId         String?   @map("decree_id")
+  sourceDocumentId String?   @map("source_document_id")
+  validFrom        DateTime? @map("valid_from") @db.Date
+  validTo          DateTime? @map("valid_to") @db.Date
+
+  article        Article         @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  scrapeRun      ScrapeRun       @relation(fields: [scrapeRunId], references: [id], onDelete: Cascade)
+  decree         ReformDecree?   @relation(fields: [decreeId], references: [id])
+  sourceDocument SourceDocument? @relation(fields: [sourceDocumentId], references: [id], onDelete: SetNull)
+
+  @@index([articleId, versionNumber(sort: Desc)])
+  @@index([scrapeRunId])
+  @@index([decreeId])
+  @@map("article_versions")
+}
+
+model ReformDecree {
+  id              String    @id @default(uuid())
+  codeId          String    @map("code_id") @db.VarChar(50)
+  decreeNumber    String?   @map("decree_number")
+  publishDate     DateTime  @map("publish_date") @db.Date
+  effectiveDate   DateTime? @map("effective_date") @db.Date
+  sourceUrl       String?   @map("source_url")
+  description     String?
+  officialGazette String?   @map("official_gazette")
+  createdAt       DateTime  @default(now()) @map("created_at")
+
+  legalCode       LegalCode        @relation(fields: [codeId], references: [id], onDelete: Restrict)
+  decreeArticles  DecreeArticle[]
+  articleVersions ArticleVersion[]
+
+  @@index([codeId, publishDate(sort: Desc)])
+  @@map("reform_decrees")
+}
+
+model DecreeArticle {
+  id         String @id @default(uuid())
+  decreeId   String @map("decree_id")
+  articleId  String @map("article_id")
+  changeType String @map("change_type")
+
+  decree  ReformDecree @relation(fields: [decreeId], references: [id], onDelete: Cascade)
+  article Article      @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@unique([decreeId, articleId])
+  @@index([articleId])
+  @@map("decree_articles")
+}
+
+model Expediente {
+  id          String           @id @default(uuid())
+  userId      String           @map("user_id")
+  name        String
+  description String?
+  status      ExpedienteStatus @default(active)
+  isDefault   Boolean          @default(false) @map("is_default")
+  createdAt   DateTime         @default(now()) @map("created_at")
+  updatedAt   DateTime         @updatedAt @map("updated_at")
+
+  user        User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  articles    CaseArticle[]
+  notes       ArticleNote[]
+  connections CaseConnection[]
+  arguments   CaseArgument[]
+
+  @@index([userId, status])
+  @@map("expedientes")
+}
+
+enum ExpedienteStatus {
+  active
+  archived
+}
+
+model CaseArticle {
+  id        String   @id @default(uuid())
+  caseId    String   @map("case_id")
+  articleId String   @map("article_id")
+  addedAt   DateTime @default(now()) @map("added_at")
+
+  expediente Expediente @relation(fields: [caseId], references: [id], onDelete: Cascade)
+  article    Article    @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@unique([caseId, articleId])
+  @@map("case_articles")
+}
+
+model ArticleNote {
+  id           String   @id @default(uuid())
+  caseId       String   @map("case_id")
+  articleId    String   @map("article_id")
+  noteType     String   @default("highlight") @map("note_type")
+  selectedText String?  @map("selected_text")
+  startOffset  Int?     @map("start_offset")
+  endOffset    Int?     @map("end_offset")
+  noteContent     String   @map("note_content") @db.Text
+  color           String   @default("#fef08a")
+  doctrineAuthor  String?  @map("doctrine_author")
+  doctrineWork    String?  @map("doctrine_work")
+  doctrinePage    String?  @map("doctrine_page")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  expediente Expediente @relation(fields: [caseId], references: [id], onDelete: Cascade)
+  article    Article    @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@index([caseId, articleId])
+  @@map("article_notes")
+}
+
+model EmbeddingCache {
+  queryHash String   @id @map("query_hash")
+  embedding Unsupported("vector(1536)")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([createdAt])
+  @@map("embedding_cache")
+}
+
+model CaseConnection {
+  id              String   @id @default(uuid())
+  caseId          String   @map("case_id")
+  sourceArticleId String   @map("source_article_id")
+  targetArticleId String   @map("target_article_id")
+  note            String?
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  expediente    Expediente @relation(fields: [caseId], references: [id], onDelete: Cascade)
+  sourceArticle Article    @relation("SourceConnection", fields: [sourceArticleId], references: [id], onDelete: Cascade)
+  targetArticle Article    @relation("TargetConnection", fields: [targetArticleId], references: [id], onDelete: Cascade)
+
+  @@unique([caseId, sourceArticleId, targetArticleId])
+  @@map("case_connections")
+}
+
+model UserFollow {
+  id        String   @id @default(uuid())
+  userId    String   @map("user_id")
+  codeId    String   @map("code_id") @db.VarChar(50)
+  articleId String?  @map("article_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  legalCode LegalCode @relation(fields: [codeId], references: [id], onDelete: Cascade)
+  article   Article?  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, codeId, articleId])
+  @@index([codeId])
+  @@index([userId])
+  @@map("user_follows")
+}
+
+model Notification {
+  id          String    @id @default(uuid())
+  userId      String    @map("user_id")
+  type        String
+  title       String
+  body        String
+  link        String?
+  read        Boolean   @default(false)
+  metadata    Json?
+  deliveredAt DateTime? @map("delivered_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, read, createdAt(sort: Desc)])
+  @@map("notifications")
+}
+
+model UserPreference {
+  id             String   @id @default(uuid())
+  userId         String   @unique @map("user_id")
+  emailAlerts    Boolean  @default(true) @map("email_alerts")
+  emailFrequency String   @default("immediate") @map("email_frequency")
+  practiceAreas  String[] @default([]) @map("practice_areas")
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_preferences")
+}
+
+model Jurisprudence {
+  id               String   @id @default(uuid())
+  registroDigital  String   @unique @map("registro_digital")
+  tipo             String
+  epoca            String?
+  instancia        String?
+  materia          String[]
+  tesisNum         String?  @map("tesis_num")
+  rubro            String
+  texto            String
+  precedentes      String?
+  sourceUrl        String?  @map("source_url")
+  contentHash      String?  @map("content_hash")
+  embedding        Unsupported("vector(1536)")?
+  searchVector     Unsupported("tsvector")? @map("search_vector")
+  lastVerifiedAt   DateTime? @default(now()) @map("last_verified_at")
+  scrapedAt        DateTime @default(now()) @map("scraped_at")
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  articleLinks     ArticleJurisprudence[]
+  versions         JurisprudenceVersion[]
+  conceptLinks     ConceptJurisprudence[]
+
+  @@index([tipo])
+  @@index([epoca])
+  @@index([instancia])
+  @@map("jurisprudence")
+}
+
+model CidhCase {
+  id            String    @id @default(uuid())
+  caseName      String    @unique @map("case_name")
+  caseNumber    String?   @map("case_number")
+  country       String?
+  decisionDate  DateTime? @map("decision_date") @db.Date
+  caseType      String?   @map("case_type")
+  summary       String?
+  fullText      String    @map("full_text")
+  sourceUrl     String?   @map("source_url")
+  contentHash   String?   @map("content_hash")
+  embedding     Unsupported("vector(1536)")?
+  searchVector  Unsupported("tsvector")? @map("search_vector")
+  lastVerifiedAt DateTime? @default(now()) @map("last_verified_at")
+  scrapedAt     DateTime  @default(now()) @map("scraped_at")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  articleLinks  ArticleCidh[]
+
+  @@index([country])
+  @@index([caseType])
+  @@map("cidh_cases")
+}
+
+model ArticleJurisprudence {
+  id               String  @id @default(uuid())
+  articleId        String  @map("article_id")
+  jurisprudenceId  String  @map("jurisprudence_id")
+  relevanceScore   Float   @default(1.0) @map("relevance_score")
+  discoveryMethod  String  @default("semantic") @map("discovery_method")
+  context          String?
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  article        Article        @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  jurisprudence  Jurisprudence  @relation(fields: [jurisprudenceId], references: [id], onDelete: Cascade)
+
+  @@unique([articleId, jurisprudenceId])
+  @@index([articleId])
+  @@index([jurisprudenceId])
+  @@map("article_jurisprudence")
+}
+
+model ArticleCidh {
+  id              String   @id @default(uuid())
+  articleId       String   @map("article_id")
+  cidhCaseId      String   @map("cidh_case_id")
+  relevanceScore  Float    @default(1.0) @map("relevance_score")
+  discoveryMethod String   @default("semantic") @map("discovery_method")
+  context         String?
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  cidhCase  CidhCase @relation(fields: [cidhCaseId], references: [id], onDelete: Cascade)
+
+  @@unique([articleId, cidhCaseId])
+  @@index([articleId])
+  @@index([cidhCaseId])
+  @@map("article_cidh")
+}
+
+model JurisprudenceVersion {
+  id               String   @id @default(uuid())
+  jurisprudenceId  String   @map("jurisprudence_id")
+  contentHash      String   @map("content_hash")
+  rubro            String
+  texto            String
+  precedentes      String?
+  changedFields    Json?    @map("changed_fields")
+  versionNumber    Int      @default(1) @map("version_number")
+  detectedAt       DateTime @default(now()) @map("detected_at")
+
+  jurisprudence Jurisprudence @relation(fields: [jurisprudenceId], references: [id], onDelete: Cascade)
+
+  @@index([jurisprudenceId, versionNumber(sort: Desc)])
+  @@map("jurisprudence_versions")
+}
+
+// ─── Source Traceability ─────────────────────────────────────────────
+
+model SourceDocument {
+  id            String   @id @default(uuid())
+  sourceUrl     String   @map("source_url")
+  fetchedAt     DateTime @default(now()) @map("fetched_at")
+  checksum      String   @db.VarChar(64)
+  rawContent    Bytes    @map("raw_content")
+  sourceType    String   @default("html") @map("source_type") @db.VarChar(10)
+  contentSize   Int      @default(0) @map("content_size")
+  legalCodeId   String   @map("legal_code_id") @db.VarChar(50)
+  scrapeRunId   String   @map("scrape_run_id")
+
+  legalCode       LegalCode        @relation(fields: [legalCodeId], references: [id], onDelete: Cascade)
+  scrapeRun       ScrapeRun        @relation(fields: [scrapeRunId], references: [id], onDelete: Cascade)
+  articles        Article[]
+  articleVersions ArticleVersion[]
+
+  @@unique([legalCodeId, checksum])
+  @@index([fetchedAt(sort: Desc)])
+  @@map("source_documents")
+}
+
+// ─── Notification Failures DLQ ──────────────────────────────────────
+
+model NotificationFailure {
+  id           String    @id @default(uuid())
+  codeId       String    @map("code_id") @db.VarChar(50)
+  articleNum   String?   @map("article_num") @db.VarChar(50)
+  changeType   String?   @map("change_type") @db.VarChar(20)
+  errorMessage String?   @map("error_message") @db.Text
+  retryCount   Int       @default(0) @map("retry_count")
+  nextRetryAt  DateTime  @default(now()) @map("next_retry_at")
+  createdAt    DateTime  @default(now()) @map("created_at")
+  resolvedAt   DateTime? @map("resolved_at")
+
+  legalCode LegalCode @relation(fields: [codeId], references: [id], onDelete: Cascade)
+
+  @@index([nextRetryAt])
+  @@map("notification_failures")
+}
+
+// ─── Knowledge Graph Models ─────────────────────────────────────────
+
+model LegalTopic {
+  id            String   @id @default(uuid())
+  name          String   @db.VarChar(200)
+  slug          String   @unique @db.VarChar(200)
+  description   String?  @db.Text
+  parentId      String?  @map("parent_id")
+  parent        LegalTopic?  @relation("TopicHierarchy", fields: [parentId], references: [id], onDelete: SetNull)
+  children      LegalTopic[] @relation("TopicHierarchy")
+  practiceArea  String   @map("practice_area") @db.VarChar(50)
+  depth         Int      @default(0)
+  sortOrder     Int      @default(0) @map("sort_order")
+  conceptCount  Int      @default(0) @map("concept_count")
+  articleCount  Int      @default(0) @map("article_count")
+  createdAt     DateTime @default(now()) @map("created_at")
+
+  concepts LegalConcept[]
+  guides   LegalGuide[]
+
+  @@index([parentId])
+  @@index([practiceArea])
+  @@index([slug])
+  @@map("legal_topics")
+}
+
+model LegalConcept {
+  id            String   @id @default(uuid())
+  name          String   @db.VarChar(200)
+  slug          String   @unique @db.VarChar(200)
+  definition    String   @db.Text
+  embedding     Unsupported("vector(1536)")?
+  topicId       String?  @map("topic_id")
+  topic         LegalTopic? @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  practiceArea  String?  @map("practice_area") @db.VarChar(50)
+  sourceCount   Int      @default(0) @map("source_count")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  articleLinks        ConceptArticle[]
+  jurisprudenceLinks  ConceptJurisprudence[]
+
+  @@index([topicId])
+  @@index([practiceArea])
+  @@index([slug])
+  @@map("legal_concepts")
+}
+
+model LegalGuide {
+  id           String   @id @default(uuid())
+  topicId      String   @map("topic_id")
+  topic        LegalTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  title        String   @db.VarChar(300)
+  slug         String   @unique @db.VarChar(300)
+  content      String   @db.Text
+  sections     Json     @default("[]")
+  articleCount Int      @default(0) @map("article_count")
+  status       String   @default("draft") @db.VarChar(20)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  @@index([topicId])
+  @@index([slug])
+  @@index([status])
+  @@map("legal_guides")
+}
+
+model ConceptArticle {
+  id              String   @id @default(uuid())
+  conceptId       String   @map("concept_id")
+  concept         LegalConcept @relation(fields: [conceptId], references: [id], onDelete: Cascade)
+  articleId       String   @map("article_id")
+  article         Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  relevance       Float    @default(1.0)
+  context         String?  @db.Text
+  discoveryMethod String   @default("ai") @map("discovery_method") @db.VarChar(20)
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  @@unique([conceptId, articleId])
+  @@index([articleId])
+  @@index([conceptId])
+  @@map("concept_articles")
+}
+
+model ConceptJurisprudence {
+  id              String   @id @default(uuid())
+  conceptId       String   @map("concept_id")
+  concept         LegalConcept @relation(fields: [conceptId], references: [id], onDelete: Cascade)
+  jurisprudenceId String   @map("jurisprudence_id")
+  jurisprudence   Jurisprudence @relation(fields: [jurisprudenceId], references: [id], onDelete: Cascade)
+  relevance       Float    @default(1.0)
+  context         String?  @db.Text
+  discoveryMethod String   @default("ai") @map("discovery_method") @db.VarChar(20)
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  @@unique([conceptId, jurisprudenceId])
+  @@index([jurisprudenceId])
+  @@index([conceptId])
+  @@map("concept_jurisprudence")
+}
+
+// ─── AI Explanations ────────────────────────────────────────────────
+
+model ArticleExplanation {
+  id         String   @id @default(uuid())
+  articleId  String   @map("article_id")
+  mode       String   @db.VarChar(20)
+  content    String   @db.Text
+  model      String   @db.VarChar(50)
+  tokenCount Int      @default(0) @map("token_count")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  article Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@unique([articleId, mode])
+  @@index([articleId])
+  @@map("article_explanations")
+}
+
+// ─── Case Arguments ─────────────────────────────────────────────────
+
+model CaseArgument {
+  id           String   @id @default(uuid())
+  caseId       String   @map("case_id")
+  title        String   @db.VarChar(300)
+  argumentType String   @default("claim") @map("argument_type") @db.VarChar(30)
+  position     Int      @default(0)
+  content      String   @default("") @db.Text
+  status       String   @default("draft") @db.VarChar(20)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  expediente Expediente       @relation(fields: [caseId], references: [id], onDelete: Cascade)
+  sources    ArgumentSource[]
+
+  @@index([caseId, position])
+  @@map("case_arguments")
+}
+
+model ArgumentSource {
+  id         String   @id @default(uuid())
+  argumentId String   @map("argument_id")
+  sourceType String   @map("source_type") @db.VarChar(20)
+  sourceId   String   @map("source_id")
+  excerpt    String?  @db.Text
+  position   Int      @default(0)
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  argument CaseArgument @relation(fields: [argumentId], references: [id], onDelete: Cascade)
+
+  @@index([argumentId, position])
+  @@map("argument_sources")
+}

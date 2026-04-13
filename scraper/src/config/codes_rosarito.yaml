@@ -1,0 +1,101 @@
+jurisdiction: municipal_ros
+codes:
+  - code_id: bando_policia_gobierno_ros
+    name: "Bando de Policía y Gobierno para el Municipio de Playas de Rosarito"
+    code_type: bando
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-10/bando-de-policia-y-gobierno-para-el-municipio-de-playas-de-rosarito.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_transito_ros
+    name: "Reglamento de Tránsito para el Municipio de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-10/reglamento-de-transito-para-el-municipio-de-playas-de-rosarito.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_admin_publica_ros
+    name: "Reglamento Interior de la Administración Pública Municipal para el Municipio de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-08/reglamento-interior-de-la-administracion-publica-municipal-para-el-municipio-de-playas-de-rosarito,-bc_(1).pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_interior_ayuntamiento_ros
+    name: "Reglamento Interior del Ayuntamiento de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-09/reglamento-interior-del-ayuntamiento-de-playas-de-rosarito,-baja-california..pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_seguridad_ciudadana_ros
+    name: "Reglamento de la Secretaría de Seguridad Ciudadana de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-08/reglamento-de-la-secretaria-de-seguridad-ciudadana-de-playas-de-rosarito,-baja-california_(1).pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_proteccion_ambiente_ros
+    name: "Reglamento de Protección al Ambiente del Municipio de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-08/reglamento-de-proteccion-al-ambiente-del-municipio-de-playas-de-rosarito,-b.-c_(1).pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_transparencia_ros
+    name: "Reglamento de Transparencia y Acceso a la Información Pública para el Municipio de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-08/reglamento-de-la-ley-de-transparencia-y-acceso-a-la-informacion-publica-para-el-municipio-de-playas-de-rosarito,-baja-california_(1).pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_adquisiciones_ros
+    name: "Reglamento de Adquisiciones, Arrendamientos y Contratación de Servicios para el Gobierno Municipal de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-10/reglamento-de-adquisiciones,-arrendamientos-y-contratacion-de-servicios-para-el-gobierno-municipal-de-playas-de-rosarito.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_alcoholes_ros
+    name: "Reglamento que Regula la Venta, Almacenaje y Consumo de Bebidas Alcohólicas en el Municipio de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-08/reglamento-que-regula-la-venta,-almacenaje-y-consumo-de-bebidas-alcoholicas-en-el-municipio-de-playas-de-rosarito,-baja-california_(1).pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_catastro_ros
+    name: "Reglamento del Catastro Inmobiliario para el Municipio de Playas de Rosarito"
+    code_type: reglamento_municipal
+    source: rosarito_muni
+    base_url: "https://www.rosarito.gob.mx/"
+    toc_url: "http://www.rosarito.gob.mx/transparencia/ver/rto-portal-2021-art-81-i-reglamentos?seccion=1"
+    article_url_template: ""
+    pdf_url: "http://www.rosarito.gob.mx/transparencia/archivo/2021-08/reglamento-del-catastro-inmobiliario-para-el-municipio-de-playas-de-rosarito,-baja-california_(1).pdf"
+    expected_articles: 0

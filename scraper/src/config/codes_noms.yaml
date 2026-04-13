@@ -1,0 +1,210 @@
+jurisdiction: federal
+state_name: "Federal"
+codes:
+  # --- STPS (Secretaría del Trabajo y Previsión Social) ---
+  - code_id: nom_001_stps_2008
+    name: "NOM-001-STPS-2008 - Edificios, locales e instalaciones"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://asinom.stps.gob.mx/upload/nom/32.pdf"
+    expected_articles: 0
+
+  - code_id: nom_002_stps_2010
+    name: "NOM-002-STPS-2010 - Prevención y protección contra incendios"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://asinom.stps.gob.mx/upload/nom/33.pdf"
+    expected_articles: 0
+
+  - code_id: nom_004_stps_1999
+    name: "NOM-004-STPS-1999 - Sistemas de protección y dispositivos de seguridad en maquinaria"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.stps.gob.mx/bp/secciones/dgsst/normatividad/normas/Nom-004.pdf"
+    expected_articles: 0
+
+  - code_id: nom_006_stps_2014
+    name: "NOM-006-STPS-2014 - Manejo y almacenamiento de materiales"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.stps.gob.mx/bp/secciones/dgsst/normatividad/normas/nom-006.pdf"
+    expected_articles: 0
+
+  - code_id: nom_009_stps_2011
+    name: "NOM-009-STPS-2011 - Condiciones de seguridad para realizar trabajos en altura"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://asinom.stps.gob.mx/upload/nom/39.pdf"
+    expected_articles: 0
+
+  - code_id: nom_035_stps_2018
+    name: "NOM-035-STPS-2018 - Factores de riesgo psicosocial en el trabajo"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.gob.mx/cms/uploads/attachment/file/540215/NORMA_Oficial_Mexicana_NOM-035-STPS-2018.pdf"
+    expected_articles: 0
+
+  # --- SEMARNAT (Secretaría de Medio Ambiente y Recursos Naturales) ---
+  - code_id: nom_001_semarnat_2021
+    name: "NOM-001-SEMARNAT-2021 - Límites de contaminantes en descargas de aguas residuales"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/001semarnat2021.pdf"
+    expected_articles: 0
+
+  - code_id: nom_059_semarnat_2010
+    name: "NOM-059-SEMARNAT-2010 - Especies nativas en riesgo"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://biblioteca.semarnat.gob.mx/janium/Documentos/Ciga/agenda/DOFsr/DO2454.pdf"
+    expected_articles: 0
+
+  - code_id: nom_083_semarnat_2003
+    name: "NOM-083-SEMARNAT-2003 - Residuos sólidos urbanos"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://biblioteca.semarnat.gob.mx/janium/Documentos/Ciga/agenda/PPD02/nom-083.pdf"
+    expected_articles: 0
+
+  # --- SSA (Secretaría de Salud) ---
+  - code_id: nom_004_ssa3_2012
+    name: "NOM-004-SSA3-2012 - Del expediente clínico"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.gob.mx/cms/uploads/attachment/file/512094/NOM-004-SSA3-2012.pdf"
+    expected_articles: 0
+
+  - code_id: nom_007_ssa2_2016
+    name: "NOM-007-SSA2-2016 - Atención de la mujer durante el embarazo, parto y puerperio"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.gob.mx/cms/uploads/attachment/file/512098/NOM-007-SSA2-2016.pdf"
+    expected_articles: 0
+
+  # --- SE / SCFI (Secretaría de Economía) ---
+  - code_id: nom_051_scfi_ssa1_2010
+    name: "NOM-051-SCFI/SSA1-2010 - Etiquetado de alimentos y bebidas"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.dof.gob.mx/2020/SEECO/NOM_051.pdf"
+    expected_articles: 0
+
+  - code_id: nom_008_scfi_2002
+    name: "NOM-008-SCFI-2002 - Sistema General de Unidades de Medida"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.cenam.mx/Documentos/NOM-008-SCFI-2002%20Modif%20090924.pdf"
+    expected_articles: 0
+
+  # --- SCT (Secretaría de Comunicaciones y Transportes) ---
+  - code_id: nom_012_sct_2_2017
+    name: "NOM-012-SCT-2-2017 - Peso y dimensiones máximas de vehículos de carga"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.sct.gob.mx/fileadmin/DireccionesGrales/DGST/Normas_Oficiales_Mexicanas/NOM-012-SCT-2-2017.pdf"
+    expected_articles: 0
+
+  - code_id: nom_068_sct_2_2014
+    name: "NOM-068-SCT-2-2014 - Transporte terrestre de materiales y residuos peligrosos"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://micrs.sct.gob.mx/images/DireccionesGrales/DGAF/DGA_Normas/Especificaciones_de_veh%C3%ADculos/NOM-068-SCT2-2014.pdf"
+    expected_articles: 0
+
+  # --- CONAGUA (Comisión Nacional del Agua) ---
+  - code_id: nom_001_conagua_2011
+    name: "NOM-001-CONAGUA-2011 - Sistemas de agua potable"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.gob.mx/cms/uploads/attachment/file/94210/NOM-001-CONAGUA-2011.pdf"
+    expected_articles: 0
+
+  - code_id: nom_003_conagua_1996
+    name: "NOM-003-CONAGUA-1996 - Requisitos para la recarga artificial de acuíferos"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.conagua.gob.mx/conagua07/contenido/documentos/NOM-003-CONAGUA-1996.pdf"
+    expected_articles: 0
+
+  # --- SEDATU / Construction ---
+  - code_id: nom_001_sedatu_2021
+    name: "NOM-001-SEDATU-2021 - Espacios públicos en asentamientos urbanos"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.gob.mx/cms/uploads/attachment/file/982106/NOM-001-SEDATU-2021.pdf"
+    expected_articles: 0
+
+  # --- ENER (Secretaría de Energía) ---
+  - code_id: nom_001_sede_2012
+    name: "NOM-001-SEDE-2012 - Instalaciones eléctricas"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.gob.mx/cms/uploads/attachment/file/512096/NOM-001-SEDE-2012.pdf"
+    expected_articles: 0
+
+  - code_id: nom_007_ener_2014
+    name: "NOM-007-ENER-2014 - Eficiencia energética en sistemas de alumbrado"
+    code_type: nom
+    source: nom
+    base_url: "https://dof.gob.mx/"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.gob.mx/cms/uploads/attachment/file/181647/NOM_007_ENER_2014.pdf"
+    expected_articles: 0

@@ -1,0 +1,102 @@
+jurisdiction: municipal_tj
+state_name: "Tijuana Municipal"
+codes:
+  - code_id: "reg_admin_pub_mun_tj"
+    name: "Reglamento de la Administracion Publica Municipal del Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20250908154640547_wp.pdf"
+    expected_articles: 0
+
+  - code_id: "bando_policia_tj"
+    name: "Bando de Policia y Gobierno para el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://policia.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://policia.tijuana.gob.mx/PDF/Reglamentos/bando%20policial%202025.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_edificacion_tj"
+    name: "Reglamento de la Ley de Edificaciones para el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20250716114815106_wp.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_urbanizacion_tj"
+    name: "Reglamento de Acciones de Urbanizacion para el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20241227113533997_wp.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_ecologia_tj"
+    name: "Reglamento de Proteccion al Ambiente para el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20230921092651331_wp.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_alcoholes_tj"
+    name: "Reglamento para la Venta, Almacenaje y Consumo Publico de Bebidas Alcoholicas en el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20211229169628_wp.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_transito_tj"
+    name: "Reglamento de Transito y Control Vehicular del Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://policia.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://policia.tijuana.gob.mx/PDF/Reglamentos/reglamento%20transito2025.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_mercados_tj"
+    name: "Reglamento para el Funcionamiento de Mercados Municipales en el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20230921090439297_wp.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_transparencia_tj"
+    name: "Reglamento de Transparencia y Acceso a la Informacion Publica para el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20211126142934605_wp.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_participacion_ciudadana_tj"
+    name: "Reglamento de Participacion Ciudadana para el Municipio de Tijuana"
+    code_type: "reglamento"
+    source: "tijuana_muni"
+    base_url: "https://www.tijuana.gob.mx"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.tijuana.gob.mx/normatividad/documentos/Reglamentos/40_20211126142027228_wp.pdf"
+    expected_articles: 0

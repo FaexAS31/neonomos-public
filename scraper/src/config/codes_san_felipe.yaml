@@ -1,0 +1,21 @@
+jurisdiction: municipal_sf
+codes:
+  - code_id: reglamento_interior_cabildo_sf
+    name: "Reglamento Interior y de Cabildo del Ayuntamiento de San Felipe"
+    code_type: reglamento_municipal
+    source: san_felipe_muni
+    base_url: "https://sanfelipe.gob.mx/"
+    toc_url: "https://dl.sanfelipe.gob.mx/transparencia/Reglamentos%20Ayuntamiento%20de%20San%20Felipe/"
+    article_url_template: ""
+    pdf_url: "https://dl.sanfelipe.gob.mx/transparencia/Reglamentos%20Ayuntamiento%20de%20San%20Felipe/REGLAMENTO%20INTERIOR%20Y%20DE%20CABILDO%20AYMTO%20DE%20SAN%20Felipe%20BC.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_admin_publica_sf
+    name: "Reglamento de la Administración Pública Municipal para el Ayuntamiento de San Felipe"
+    code_type: reglamento_municipal
+    source: san_felipe_muni
+    base_url: "https://sanfelipe.gob.mx/"
+    toc_url: "https://dl.sanfelipe.gob.mx/transparencia/Reglamentos%20Ayuntamiento%20de%20San%20Felipe/"
+    article_url_template: ""
+    pdf_url: "https://dl.sanfelipe.gob.mx/transparencia/Reglamentos%20Ayuntamiento%20de%20San%20Felipe/REGLAMENTRO%20DE%20LA%20ADMINISTRACION%20PUBLICA%20MUNICIPAL%20PARA%20EL%20AYUNTAMIENTO%20DE%20SAN%20FELIPE.pdf"
+    expected_articles: 0

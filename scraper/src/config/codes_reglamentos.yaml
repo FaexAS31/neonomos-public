@@ -1,0 +1,1395 @@
+jurisdiction: federal
+state_name: "Federal"
+codes:
+  - code_id: "reg_art121-122_lft_050614_federal"
+    name: "REGLAMENTOde los Artículos 121 y 122 de la Ley Federal del Trabajo"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_Art121-122_LFT_050614.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_Art121-122_LFT_050614.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_ccomer_mpsc_federal"
+    name: "REGLAMENTO del Código de Comercio en 
+				Materia de Prestadores de Servicios de Certificación"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CComer_MPSC.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CComer_MPSC.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_cff_federal"
+    name: "REGLAMENTO del Código Fiscal de la Federación"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_laam_060320_federal"
+    name: "REGLAMENTO de la Ley de Ascensos de la Armada de MéxicoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAM_060320.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAM_060320.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_laassp_federal"
+    name: "REGLAMENTO de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector PúblicoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAASSP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAASSP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_laat_040615_federal"
+    name: "REGLAMENTOde la Ley de Ayuda Alimentaria para los Trabajadores"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAT_040615.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAT_040615.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lac_federal"
+    name: "REGLAMENTO de la Ley de Aviación CivilOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAC.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAC.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_ladua_federal"
+    name: "REGLAMENTO de la Ley AduaneraOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_laero_federal"
+    name: "REGLAMENTO de la Ley de AeropuertosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAero.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAero.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lagra_fodmc_federal"
+    name: "REGLAMENTO de la Ley Agraria para Fomentar la Organización y Desarrollo de la Mujer Campesina"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAgra_FODMC.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAgra_FODMC.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lagra_mcdets_federal"
+    name: "REGLAMENTO de la Ley Agraria en Materia de Certificación de Derechos Ejidales y Titulación de Solares"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAgra_MCDETS.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAgra_MCDETS.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lagra_mopr_federal"
+    name: "REGLAMENTO de la Ley Agraria en Materia de Ordenamiento de la Propiedad Rural"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAgra_MOPR.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAgra_MOPR.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lan_250814_federal"
+    name: "REGLAMENTO de la Ley de Aguas NacionalesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAN_250814.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAN_250814.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lapp_200217_federal"
+    name: "REGLAMENTO de la Ley de Asociaciones Público PrivadasOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAPP_200217.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAPP_200217.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_larcp_federal"
+    name: "REGLAMENTO de la Ley de Asociaciones Religiosas y Culto PúblicoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LARCP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LARCP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_larefam_federal"
+    name: "REGLAMENTO de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea MexicanosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lbogm_federal"
+    name: "REGLAMENTO de la Ley de Bioseguridad de Organismos Genéticamente ModificadosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LBOGM.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LBOGM.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lce_federal"
+    name: "REGLAMENTO de la Ley de Comercio ExteriorOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCE.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCE.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lcec_federal"
+    name: "REGLAMENTO de la Ley de Cámaras Empresariales y sus ConfederacionesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCEC.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCEC.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lcfe_090215_federal"
+    name: "REGLAMENTO de la Ley de la Comisión Federal de ElectricidadOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCFE_090215.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCFE_090215.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_ldcmpme_240518_federal"
+    name: "REGLAMENTO de la Ley para el Desarrollo de la 
+				Competitividad de la Micro, Pequeña y Mediana EmpresaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LDCMPME_240518.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LDCMPME_240518.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_ldrs_moirsse_federal"
+    name: "REGLAMENTO de la Ley de Desarrollo Rural Sustentable en Materia de Organismos, Instancias de 
+				Representación, Sistemas y Servicios Especializados"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LDRS_MOIRSSE.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LDRS_MOIRSSE.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lecampo_federal"
+    name: "REGLAMENTO de la Ley deEnergía para el Campo"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LECampo.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LECampo.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_leg_federal"
+    name: "REGLAMENTO de la Ley de Energía Geotérmica"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEG.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEG.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lemefam_federal"
+    name: "REGLAMENTO de la Ley de Educación Militar del Ejército y Fuerza Aérea MexicanosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEMEFAM.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEMEFAM.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_len_270120_federal"
+    name: "REGLAMENTO de la Ley de Educación NavalOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEN_270120.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEN_270120.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfa_federal"
+    name: "REGLAMENTO de la Ley Federal de Archivos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfaebsp_federal"
+    name: "REGLAMENTO de la Ley Federal para la Administración y Enajenación de Bienes del Sector PúblicoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFAEBSP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFAEBSP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfafe_federal"
+    name: "REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFAFE.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFAFE.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfce_federal"
+    name: "REGLAMENTO de la Ley Federal de Competencia Económica"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCE.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCE.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfcine_federal"
+    name: "REGLAMENTO de la Ley Federal de Cinematografía"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCine.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCine.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfcp_federal"
+    name: "REGLAMENTO de la Ley Federal de Correduría PúblicaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfcprecquim_federal"
+    name: "REGLAMENTO de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y 
+				Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCPrecQuim.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFCPrecQuim.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfda_federal"
+    name: "REGLAMENTO de la Ley Federal del Derecho de AutorOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFDA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFDA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfea_federal"
+    name: "REGLAMENTO de la Ley de Firma Electrónica Avanzada"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFEA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFEA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfep_federal"
+    name: "REGLAMENTO de la Ley Federal de las Entidades ParaestatalesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFEP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFEP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lffarosc_federal"
+    name: "REGLAMENTO de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFFAROSC.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFFAROSC.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfgfaga_fe_16may55_federal"
+    name: "REGLAMENTOde la Ley que Crea el Fondo de Garantía y Fomento para 
+				la Agricultura, Ganadería y AviculturaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFGFAGA_fe_16may55.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFGFAGA_fe_16may55.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfif_art95_federal"
+    name: "REGLAMENTO del Artículo 95 de la Ley Federal de Instituciones de Fianzas, para el Cobro de Fianzas Otorgadas a Favor de la Federación, del Distrito Federal, 
+				de los Estados y de los Municipios, Distintas de las que Garantizan Obligaciones Fiscales Federales a cargo de Terceros"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFIF_Art95.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFIF_Art95.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfjs_federal"
+    name: "REGLAMENTO de la Ley Federal de Juegos y SorteosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFJS.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFJS.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfll_federal"
+    name: "REGLAMENTO de la Ley de Fomento para la Lectura y el Libro"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFLL.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFLL.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfmn_federal"
+    name: "REGLAMENTOde la Ley Federal Sobre Metrología y NormalizaciónOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFMN.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFMN.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfmzaah_031220_federal"
+    name: "REGLAMENTO de la Ley Federal Sobre Monumentos y Zonas Arqueológicas, Artísticos e HistóricosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFMZAAH_031220.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFMZAAH_031220.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfpc_191219_federal"
+    name: "REGLAMENTO de la Ley Federal de Protección al ConsumidorOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPC_191219.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPC_191219.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfpc_art122_federal"
+    name: "REGLAMENTOdel Artículo 122 de la Ley Federal de Protección al Consumidor"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPC_Art122.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPC_Art122.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfpccs_federal"
+    name: "REGLAMENTO de la Ley Federal de Producción, Certificación y Comercio de Semillas"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPCCS.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPCCS.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfpdppp_federal"
+    name: "REGLAMENTO de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPDPPP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPDPPP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfpiorpi_federal"
+    name: "REGLAMENTO de la Ley Federal para la Prevención e Identificación de 
+				Operaciones con Recursos de Procedencia Ilícita"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPIORPI.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPIORPI.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfprh_federal"
+    name: "REGLAMENTO de la Ley Federal de Presupuesto y Responsabilidad HacendariaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPRH.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPRH.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfrt_mcpctrt_federal"
+    name: "REGLAMENTOde la Ley Federal de Radio y Televisión, en Materia de Concesiones, Permisos y Contenido de las Transmisiones de Radio y Televisión"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFRT_MCPCTRT.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFRT_MCPCTRT.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfsa_federal"
+    name: "REGLAMENTO de la Ley Federal de Sanidad Animal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFSA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFSA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfsp_federal"
+    name: "REGLAMENTO de la Ley Federal de Seguridad Privada"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFSP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFSP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfsv_federal"
+    name: "REGLAMENTO de la Ley Federal de Sanidad Vegetal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFSV.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFSV.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lftaipg_federal"
+    name: "REGLAMENTO de la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFTAIPG.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFTAIPG.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lftr_mcsre_federal"
+    name: "REGLAMENTOde la Ley Federal de Telecomunicaciones y Radiodifusión en Materia 
+				de Capacidad Satelital como Reserva del EstadoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFTR_MCSRE.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFTR_MCSRE.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfvv_federal"
+    name: "REGLAMENTO de la Ley Federal de Variedades Vegetales"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFVV.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFVV.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lfzee_290917_federal"
+    name: "REGLAMENTOde la Ley Federal de Zonas Económicas EspecialesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFZEE_290917.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFZEE_290917.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgamvlv_federal"
+    name: "REGLAMENTO de la Ley General de Acceso de las Mujeres a una Vida Libre de ViolenciaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGAMVLV.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGAMVLV.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgappcea_federal"
+    name: "REGLAMENTO de la Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGAPPCEA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGAPPCEA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgcc_mrne_281014_federal"
+    name: "REGLAMENTO de la Ley General de Cambio Climático en Materia del Registro Nacional de Emisiones"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCC_MRNE_281014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCC_MRNE_281014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgcdc_291118_federal"
+    name: "REGLAMENTO de la Ley General de Cultura y Derechos CulturalesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCDC_291118.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCDC_291118.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgcfd_federal"
+    name: "REGLAMENTO de la Ley General de Cultura Física y DeporteOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCFD.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCFD.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgct_federal"
+    name: "REGLAMENTOde la Ley General para el Control del TabacoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCT.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCT.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgdfs_091220_federal"
+    name: "REGLAMENTO de la Ley General de Desarrollo Forestal SustentableOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDFS_091220.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDFS_091220.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgdnna_federal"
+    name: "REGLAMENTO de la Ley General de los Derechos de Niñas, Niños y Adolescentes"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDNNA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDNNA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgds_federal"
+    name: "REGLAMENTOde la Ley General de Desarrollo SocialOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDS.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDS.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgeepa_anp_federal"
+    name: "REGLAMENTO de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Áreas Naturales ProtegidasOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_ANP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_ANP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgeepa_maaa_311014_federal"
+    name: "REGLAMENTO de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Autorregulación 
+				y Auditorías AmbientalesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MAAA_311014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MAAA_311014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgeepa_meia_311014_federal"
+    name: "REGLAMENTOde la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Evaluación del Impacto AmbientalOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MEIA_311014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MEIA_311014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgeepa_moe_311014_federal"
+    name: "REGLAMENTOde la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Ordenamiento EcológicoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MOE_311014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MOE_311014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgeepa_mpcca_311014_federal"
+    name: "REGLAMENTO de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en 
+				Materia de Prevención y Control de la Contaminación de la AtmósferaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MPCCA_311014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MPCCA_311014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgeepa_mretc_311014_federal"
+    name: "REGLAMENTO de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en 
+				Materia de Registro de Emisiones y Transferencia de ContaminantesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MRETC_311014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MRETC_311014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgife_federal"
+    name: "REGLAMENTO de la Ley General de la Infraestructura Física Educativa"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGIFE.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGIFE.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgipd_federal"
+    name: "REGLAMENTO de la Ley General para la Inclusión de las Personas con Discapacidad"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGIPD.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGIPD.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgn_111220_federal"
+    name: "REGLAMENTO de la Ley de la Guardia NacionalOriginalDOF 29/06/2019Reforma"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGN_111220.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGN_111220.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgp_federal"
+    name: "REGLAMENTOde la Ley General de PoblaciónOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgpc_091215_federal"
+    name: "REGLAMENTO de la Ley General de Protección CivilOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPC_091215.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPC_091215.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgpgir_311014_federal"
+    name: "REGLAMENTO de la Ley General para la Prevención y Gestión Integral de los ResiduosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPGIR_311014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPGIR_311014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgpsacdii_100516_federal"
+    name: "REGLAMENTO de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral InfantilOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPSACDII_100516.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPSACDII_100516.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgpsedmtp_federal"
+    name: "REGLAMENTO de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y 
+				Asistencia a las Víctimas de estos Delitos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPSEDMTP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPSEDMTP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgpsvd_190914_federal"
+    name: "REGLAMENTO de la Ley General para la Prevención Social de la Violencia y la Delincuencia"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPSVD_190914.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGPSVD_190914.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mcsaeps_orig_18ene88_ima_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de Control Sanitario de 
+				Actividades, Establecimientos, Productos y ServiciosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSAEPS_orig_18ene88_ima.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSAEPS_orig_18ene88_ima.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mcsotcsh_orig_20feb85_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de Control Sanitario de la 
+				Disposición de Órganos, Tejidos y Cadáveres de Seres HumanosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSOTCSH_orig_20feb85.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSOTCSH_orig_20feb85.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mcspiumc_120121_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de Control Sanitario para la Producción, 
+				Investigación y Uso Medicinal de la Cannabis y sus Derivados FarmacológicosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSPIUMC_120121.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSPIUMC_120121.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mis_orig_06ene87_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de Investigación para la SaludOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MIS_orig_06ene87.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MIS_orig_06ene87.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mp_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de PublicidadOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mpsam_170718_federal"
+    name: "REGLAMENTOde la Ley General de Salud en Materia de Prestación de Servicios de Atención MédicaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_170718.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_170718.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mpss_171214_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de Protección Social en SaludOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSS_171214.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSS_171214.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_msi_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de Sanidad InternacionalOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MSI.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MSI.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgs_mt_federal"
+    name: "REGLAMENTO de la Ley General de Salud en Materia de Trasplantes"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MT.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MT.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgt_160817_federal"
+    name: "REGLAMENTO de la Ley General de TurismoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGT_160817.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGT_160817.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgv_federal"
+    name: "REGLAMENTOde la Ley General de Víctimas"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGV.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGV.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lgvs_federal"
+    name: "REGLAMENTO de la Ley General de Vida SilvestreOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGVS.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGVS.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lhidro_federal"
+    name: "REGLAMENTO de la Ley de Hidrocarburos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LHidro.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LHidro.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lie_federal"
+    name: "REGLAMENTO de la Ley de la Industria Eléctrica"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIE.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIE.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lieg_federal"
+    name: "REGLAMENTO de la Ley de Información Estadística y GeográficaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIEG.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIEG.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lieps_federal"
+    name: "REGLAMENTO de la Ley del Impuesto Especial sobre Producción y Servicios"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIEPS.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIEPS.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_liernie_170816_federal"
+    name: "REGLAMENTO de la Ley de Inversión Extranjera y del Registro Nacional de Inversiones ExtranjerasOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIERNIE_170816.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIERNIE_170816.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lifnct_federal"
+    name: "REGLAMENTO de la Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIFNCT.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIFNCT.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lih_220517_federal"
+    name: "REGLAMENTO de la Ley de Ingresos sobre HidrocarburosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIH_220517.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIH_220517.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_linfonavit_mtai_federal"
+    name: "REGLAMENTO de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores en Materia 
+				de Transparencia y Acceso a la InformaciónOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LInfonavit_MTAI.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LInfonavit_MTAI.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lisr_060516_federal"
+    name: "REGLAMENTO de la Ley del Impuesto sobre la RentaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISR_060516.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISR_060516.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lissfam_190219_federal"
+    name: "REGLAMENTO de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas MexicanasOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISSFAM_190219.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISSFAM_190219.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_liva_250914_federal"
+    name: "REGLAMENTO de la Ley del Impuesto al Valor AgregadoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIVA_250914.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIVA_250914.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lmigra_federal"
+    name: "REGLAMENTOde la Ley de MigraciónOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMigra.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMigra.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lmin_federal"
+    name: "REGLAMENTO de la Ley MineraOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMin.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMin.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lnac_federal"
+    name: "REGLAMENTOde la Ley de NacionalidadOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LNac.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LNac.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lncm_040315_federal"
+    name: "REGLAMENTO de la Ley de Navegación y Comercio Marítimos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LNCM_040315.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LNCM_040315.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_logan_federal"
+    name: "REGLAMENTO de la Ley de Organizaciones GanaderasOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOGan.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOGan.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_loinah_240521_federal"
+    name: "REGLAMENTO de la Ley Orgánica del Instituto Nacional de Antropología e HistoriaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOINAH_240521.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOINAH_240521.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lopgjdf_federal"
+    name: "REGLAMENTOde la Ley Orgánica de la Procuraduría General de Justicia del Distrito Federal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPGJDF.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPGJDF.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lopgr_federal"
+    name: "REGLAMENTOde la Ley Orgánica de la 
+				Procuraduría General de la RepúblicaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPGR.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPGR.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lopsrm_federal"
+    name: "REGLAMENTO de la Ley de Obras Públicas y Servicios Relacionados con las MismasOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPSRM.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPSRM.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lpdb_federal"
+    name: "REGLAMENTO de la Ley de Promoción y Desarrollo de los Bioenergéticos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPDB.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPDB.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lpesca_federal"
+    name: "REGLAMENTO de la Ley de PescaOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPesca.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPesca.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lpf_220814_federal"
+    name: "REGLAMENTO de la Ley de la Policía FederalOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPF_220814.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPF_220814.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lpi_161216_federal"
+    name: "REGLAMENTO de la Ley de la Propiedad IndustrialOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPI_161216.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPI_161216.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lpm_090215_federal"
+    name: "REGLAMENTO de la Ley de Petróleos MexicanosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPM_090215.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPM_090215.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lpo_federal"
+    name: "REGLAMENTOde la Ley de Productos OrgánicosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPO.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPO.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lppddhp_federal"
+    name: "REGLAMENTO de la Ley para la Protección de Personas 
+				Defensoras de Derechos Humanos y Periodistas"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPPDDHP.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPPDDHP.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lpue_federal"
+    name: "REGLAMENTO de la Ley de PuertosOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPue.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPue.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lrart5c_orig_01oct45_federal"
+    name: "REGLAMENTO de la Ley Reglamentaria del Artículo 5o. Constitucional, Relativo al Ejercicio de las Profesiones en el Distrito FederalOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRArt5C_orig_01oct45.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRArt5C_orig_01oct45.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lrmineras_federal"
+    name: "REGLAMENTO de la Ley que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan 
+				Isótopos Hendibles que puedan Producir Energía Nuclear"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRMineras.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRMineras.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lrpc_federal"
+    name: "REGLAMENTOde la Ley sobre Refugiados y Protección Complementaria"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRPC.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRPC.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lrpv_federal"
+    name: "REGLAMENTO de la Ley del Registro Público Vehicular"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRPV.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LRPV.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lsar_federal"
+    name: "REGLAMENTO de la Ley de los Sistemas de Ahorro para el RetiroOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSAR.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSAR.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lsem_171019_federal"
+    name: "REGLAMENTO de la Ley del Servicio Exterior MexicanoOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSEM_171019.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSEM_171019.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lsm_orig_10nov42_ima_federal"
+    name: "REGLAMENTO de la Ley del Servicio MilitarOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSM_orig_10nov42_ima.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSM_orig_10nov42_ima.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lspcapf_federal"
+    name: "REGLAMENTO de la Ley del Servicio Profesional de Carrera en la Administración Pública FederalOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSPCAPF.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSPCAPF.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lspee_ma_311014_federal"
+    name: "REGLAMENTO de la Ley del Servicio Público de Energía Eléctrica, en Materia de AportacionesOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSPEE_MA_311014.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSPEE_MA_311014.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lss_macerf_federal"
+    name: "REGLAMENTO de la Ley del Seguro Social en Materia de Afiliación, 
+				Clasificación de Empresas, Recaudación y FiscalizaciónOriginal"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSS_MACERF.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSS_MACERF.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lss_maeba_federal"
+    name: "REGLAMENTO de la Ley del Seguro Social, en materia de administración y enajenación de bienes adjudicados con motivo de la 
+				aplicación del procedimiento administrativo de ejecución"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSS_MAEBA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSS_MAEBA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lss_rfargfa_federal"
+    name: "REGLAMENTO de la Ley del Seguro Social para la constitución, inversión y uso para la operación de las Reservas Financieras y 
+				Actuariales y la Reserva General Financiera y Actuarial, así como para la determinación de los costos financieros que deberán reintegrarse a 
+				la Reserva de Operación para Contingencias y Financiamiento"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSS_RFARGFA.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSS_RFARGFA.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lte_040517_federal"
+    name: "REGLAMENTO de la Ley de Transición Energética"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LTE_040517.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LTE_040517.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_ltf_300617_federal"
+    name: "REGLAMENTO de la Ley de Tesorería de la Federación"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LTF_300617.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LTF_300617.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_lupdecr_federal"
+    name: "REGLAMENTO de la Ley para el Uso y Protección de la Denominación y del Emblema de la Cruz Roja"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LUPDECR.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LUPDECR.pdf"
+    expected_articles: 0
+
+  - code_id: "reg_t3_lhidro_federal"
+    name: "REGLAMENTO de las actividades a que se refiere el Título Tercero de la Ley de Hidrocarburos"
+    code_type: "reglamento"
+    source: "diputados"
+    base_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_T3_LHidro.pdf"
+    toc_url: ""
+    article_url_template: ""
+    pdf_url: "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_T3_LHidro.pdf"
+    expected_articles: 0

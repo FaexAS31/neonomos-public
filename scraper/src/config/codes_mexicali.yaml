@@ -1,0 +1,201 @@
+jurisdiction: municipal_mxl
+codes:
+  - code_id: bando_policia_gobierno_mxl
+    name: "Bando de Policía y Gobierno del Municipio de Mexicali"
+    code_type: bando
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/bandoPoliciayGobierno.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_transito_mxl
+    name: "Reglamento de Tránsito para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/ReglamentodeTransito.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_edificaciones_mxl
+    name: "Reglamento de Edificaciones para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/edificaciones.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_proteccion_ambiente_mxl
+    name: "Reglamento de Protección al Ambiente para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/proteccionAmbiente.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_proteccion_civil_mxl
+    name: "Reglamento Municipal de Protección Civil de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/proteccionCivil.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_adquisiciones_mxl
+    name: "Reglamento de Adquisiciones, Arrendamientos y Contratación de Servicios para el Gobierno Municipal de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_transparencia_mxl
+    name: "Reglamento de Transparencia y Acceso a la Información Pública del Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/transparenciayAccesoInformacion.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_interior_ayuntamiento_mxl
+    name: "Reglamento Interior del Ayuntamiento de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_admin_publica_mxl
+    name: "Reglamento de la Administración Pública del Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_comercio_mxl
+    name: "Reglamento para el Ejercicio del Comercio o de Otras Actividades en la Vía Pública del Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/ejercicioComercio.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_catastro_mxl
+    name: "Reglamento de Catastro Inmobiliario para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/catastroInmobiliario.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_alcoholes_mxl
+    name: "Reglamento para la Venta, Almacenaje y Consumo Público de Bebidas Alcohólicas para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_urbanizacion_mxl
+    name: "Reglamento General de Acciones de Urbanización para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/generalAccionesUrbanizacion.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_prevencion_incendios_mxl
+    name: "Reglamento de Prevención de Incendios para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/nuevoprevencionIncendios.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_animales_domesticos_mxl
+    name: "Reglamento para el Control de los Animales Domésticos del Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/controlAnimalesDomesticos.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_transporte_publico_mxl
+    name: "Reglamento de Transporte Público para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/transportePublico.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_imagen_urbana_mxl
+    name: "Reglamento de Imagen Urbana para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/imagenUrbana.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_participacion_ciudadana_mxl
+    name: "Reglamento de Participación Ciudadana y Vecinal para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/participacionCiudadanayVecinal.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_estacionamientos_mxl
+    name: "Reglamento de Estacionamientos del Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_cementerios_mxl
+    name: "Reglamento de Cementerios para el Municipio de Mexicali"
+    code_type: reglamento_municipal
+    source: mexicali_muni
+    base_url: "http://www.mexicali.gob.mx/"
+    toc_url: "http://www.mexicali.gob.mx/transparencia/pages/reglamentos-22ayunta.html"
+    article_url_template: ""
+    pdf_url: "http://www.mexicali.gob.mx/transparencia/normatividad/reglamentos/pdf/cementerios.pdf"
+    expected_articles: 0

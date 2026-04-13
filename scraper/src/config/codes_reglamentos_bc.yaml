@@ -1,0 +1,91 @@
+jurisdiction: bc
+codes:
+  - code_id: reglamento_interno_oficialia_mayor_bc
+    name: "Reglamento Interno de la Oficialía Mayor de Gobierno de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: "https://www.bajacalifornia.gob.mx/Documentos/oficialia/doctos/reglamentos/Reglamento%20Interno%20de%20la%20Oficialia%20Mayor.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_interno_hacienda_bc
+    name: "Reglamento Interno de la Secretaría de Hacienda del Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: "https://www.bajacalifornia.gob.mx/Documentos/oficialia/doctos/reglamentos/Periodico-84-CXXVII-20201228-SECCIONXIII.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_adquisiciones_arrendamientos_bc
+    name: "Reglamento de la Ley de Adquisiciones, Arrendamientos y Servicios para el Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: "https://www.bajacalifornia.gob.mx/Documentos/oficialia/doctos/reglamentos/reglamento%20de%20la%20ley%20de%20adquisiciones,%20arrendamientos%20y%20servicios%20para%20el%20estado%20de%20b.c.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_transparencia_acceso_bc
+    name: "Reglamento de la Ley de Transparencia y Acceso a la Información Pública para el Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: "https://wsextbc.ebajacalifornia.gob.mx/CdnBc/api/Imagenes/ObtenerImagenDeSistema?sistemaSolicitante=PeriodicoOficial/2016/Septiembre&nombreArchivo=Periodico-43-CXXIII-2016923-SECCI%C3%93N%20III.pdf&descargar=false"
+    expected_articles: 0
+
+  - code_id: reglamento_fraccionamientos_bc
+    name: "Reglamento de Fraccionamientos del Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: "http://www.ordenjuridico.gob.mx/Documentos/Estatal/Baja%20California/wo120222.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_enajenacion_bienes_bc
+    name: "Reglamento para la Enajenación de Bienes Inmuebles del Dominio Privado del Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: "http://dceg.bajacalifornia.gob.mx/uct/transparenciabc/portal/biblioteca/023_reglamentos/1OMG/REGLAMENTO%20ENAJENACION%20BIENES%20INMUEB%20DOMIN%20PRIVADO%20SECC-I-01-06-2012.pdf"
+    expected_articles: 0
+
+  - code_id: reglamento_escalafon_trabajadores_bc
+    name: "Reglamento de Escalafón de los Trabajadores de Base del Poder Ejecutivo del Gobierno del Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_tribunal_arbitraje_bc
+    name: "Reglamento Interior del Tribunal de Arbitraje del Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: ""
+    expected_articles: 0
+
+  - code_id: reglamento_interno_stps_bc
+    name: "Reglamento Interno de la Secretaría del Trabajo y Previsión Social del Estado de Baja California"
+    code_type: reglamento
+    source: congreso_bc
+    base_url: "https://www.bajacalifornia.gob.mx/"
+    toc_url: "https://www.bajacalifornia.gob.mx/oficialia/Normatividad/Reglamentos"
+    article_url_template: ""
+    pdf_url: "https://www.bajacalifornia.gob.mx/Documentos/oficialia/doctos/reglamentos/reglamento%20interno%20de%20la%20secretaria%20del%20trabajo%20y%20prevision%20Social.pdf"
+    expected_articles: 0

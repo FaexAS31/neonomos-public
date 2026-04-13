@@ -1,0 +1,75 @@
+# Known acronyms to preserve during case normalization.
+# These words remain ALL-CAPS when ALL-CAPS text is converted to sentence case.
+# Add new acronyms here instead of editing pdf_cleaner.py.
+acronyms:
+  # Official Gazette / Constitution
+  - DOF
+  - CPEUM
+  # Judiciary
+  - SJF
+  - SCJN
+  - CJF
+  # Human Rights
+  - CIDH
+  - CADH
+  - CNDH
+  # Labor / Social Security
+  - LFT
+  - LFTSE
+  - IMSS
+  - ISSSTE
+  - ISSSFAM
+  - INFONAVIT
+  - FONACOT
+  # Tax / Finance
+  - SAT
+  - SHCP
+  - IVA
+  - ISR
+  - IEPS
+  - RFC
+  - BANXICO
+  # Law Enforcement / Justice
+  - PGR
+  - FGR
+  # Government Agencies
+  - SEGOB
+  - SEP
+  - SEDENA
+  - SEMAR
+  # Environment / Energy
+  - CONAGUA
+  - SEMARNAT
+  - CFE
+  - PEMEX
+  - CENACE
+  - CRE
+  - ASEA
+  - CONAFOR
+  - CONANP
+  # Regulatory Bodies
+  - LGRA
+  - NOM
+  - COFECE
+  - PROFECO
+  - CONDUSEF
+  - CONSAR
+  - CNBV
+  - INAI
+  # Statistics / Science
+  - INEGI
+  - CONACYT
+  - CONAHCYT
+  # Identity / Electoral
+  - CURP
+  - INE
+  # Social
+  - DIF
+  - SIPINNA
+  - SIPINA
+  # International
+  - ONU
+  - OEA
+  - OIT
+  - TLCAN
+  - TMEC
